@@ -991,10 +991,14 @@
   "units": 1.5,
   "pred_away": 19.856,
   "pred_home": 26.92,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-11-23T22:18:34Z",
   "line_first": -3.0,
-  "line_updated_at": "2026-11-28T18:35:07Z"
+  "line_updated_at": "2026-11-28T18:35:07Z",
+  "home_pts": 20.0,
+  "away_pts": 17.0,
+  "result": 1,
+  "net": 1.364
  },
  {
   "id": "2026_12_CAR_TB|spread",
@@ -1009,12 +1013,14 @@
   "home": "TB",
   "team": "TB",
   "side": null,
-  "line": -3.0,
+  "line": -3.5,
   "edge": 3.655,
   "units": 1.0,
   "pred_away": 19.561,
   "pred_home": 26.216,
   "status": "pending",
-  "logged_at": "2026-11-23T22:18:34Z"
+  "logged_at": "2026-11-23T22:18:34Z",
+  "line_first": -3.0,
+  "line_updated_at": "2026-11-30T23:48:33Z"
  }
 ]
