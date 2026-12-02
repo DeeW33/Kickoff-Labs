@@ -6376,11 +6376,14 @@
   "away": "CAR",
   "home": "TB",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-11-28T18:35:07Z",
   "team": "TB",
   "line": null,
-  "side": null
+  "side": null,
+  "home_pts": 20.0,
+  "away_pts": 38.0,
+  "result": -1
  },
  {
   "id": "2026_12_CAR_TB|spread",
@@ -6391,11 +6394,14 @@
   "away": "CAR",
   "home": "TB",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-11-28T18:35:07Z",
   "team": "TB",
   "line": -3.0,
-  "side": null
+  "side": null,
+  "home_pts": 20.0,
+  "away_pts": 38.0,
+  "result": -1
  },
  {
   "id": "2026_12_CAR_TB|total",
@@ -6406,10 +6412,58 @@
   "away": "CAR",
   "home": "TB",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-11-28T18:35:07Z",
   "team": null,
   "line": 43.5,
+  "side": "Over",
+  "home_pts": 20.0,
+  "away_pts": 38.0,
+  "result": 1
+ },
+ {
+  "id": "2026_13_KC_LA|su",
+  "type": "su",
+  "game_id": "2026_13_KC_LA",
+  "league": "nfl",
+  "kickoff": "2026-12-04T01:15:00Z",
+  "away": "KC",
+  "home": "LA",
+  "units": 1.0,
+  "status": "pending",
+  "logged_at": "2026-12-02T08:21:59Z",
+  "team": "LA",
+  "line": null,
+  "side": null
+ },
+ {
+  "id": "2026_13_KC_LA|spread",
+  "type": "spread",
+  "game_id": "2026_13_KC_LA",
+  "league": "nfl",
+  "kickoff": "2026-12-04T01:15:00Z",
+  "away": "KC",
+  "home": "LA",
+  "units": 1.0,
+  "status": "pending",
+  "logged_at": "2026-12-02T08:21:59Z",
+  "team": "LA",
+  "line": 2.5,
+  "side": null
+ },
+ {
+  "id": "2026_13_KC_LA|total",
+  "type": "total",
+  "game_id": "2026_13_KC_LA",
+  "league": "nfl",
+  "kickoff": "2026-12-04T01:15:00Z",
+  "away": "KC",
+  "home": "LA",
+  "units": 1.0,
+  "status": "pending",
+  "logged_at": "2026-12-02T08:21:59Z",
+  "team": null,
+  "line": 42.5,
   "side": "Over"
  }
 ]
