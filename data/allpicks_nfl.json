@@ -6465,5 +6465,21 @@
   "team": null,
   "line": 42.5,
   "side": "Over"
+ },
+ {
+  "id": "2026_13_KC_LA|ml",
+  "type": "ml",
+  "game_id": "2026_13_KC_LA",
+  "league": "nfl",
+  "kickoff": "2026-12-04T01:15:00Z",
+  "away": "KC",
+  "home": "LA",
+  "units": 1.0,
+  "status": "pending",
+  "logged_at": "2026-12-03T12:59:58Z",
+  "team": "LA",
+  "line": null,
+  "side": null,
+  "ml": 102.0
  }
 ]

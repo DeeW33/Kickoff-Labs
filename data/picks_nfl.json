@@ -1013,13 +1013,15 @@
   "home": "LA",
   "team": "LA",
   "side": null,
-  "line": 2.5,
+  "line": 1.5,
   "edge": 5.24,
   "units": 1.5,
   "pred_away": 22.965,
   "pred_home": 25.704,
   "status": "pending",
-  "logged_at": "2026-12-02T08:21:59Z"
+  "logged_at": "2026-12-02T08:21:59Z",
+  "line_first": 2.5,
+  "line_updated_at": "2026-12-03T12:59:58Z"
  },
  {
   "id": "2026_13_CIN_CLE|spread",
@@ -1034,13 +1036,15 @@
   "home": "CLE",
   "team": "CIN",
   "side": null,
-  "line": -6.5,
+  "line": -7.0,
   "edge": 4.129,
   "units": 1.5,
   "pred_away": 26.936,
   "pred_home": 16.307,
   "status": "pending",
-  "logged_at": "2026-12-02T08:21:59Z"
+  "logged_at": "2026-12-02T08:21:59Z",
+  "line_first": -6.5,
+  "line_updated_at": "2026-12-03T12:59:58Z"
  },
  {
   "id": "2026_13_WAS_TEN|spread",
@@ -1055,13 +1059,15 @@
   "home": "TEN",
   "team": "WAS",
   "side": null,
-  "line": -4.5,
+  "line": -3.5,
   "edge": 3.896,
   "units": 1.0,
   "pred_away": 25.967,
   "pred_home": 17.572,
   "status": "pending",
-  "logged_at": "2026-12-02T08:21:59Z"
+  "logged_at": "2026-12-02T08:21:59Z",
+  "line_first": -4.5,
+  "line_updated_at": "2026-12-03T12:59:58Z"
  },
  {
   "id": "2026_13_MIA_DEN|spread",
