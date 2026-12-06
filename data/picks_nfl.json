@@ -1107,7 +1107,7 @@
   "home": "PIT",
   "team": "PIT",
   "side": null,
-  "line": 1.5,
+  "line": 2.5,
   "edge": 3.328,
   "units": 1.0,
   "pred_away": 20.453,
@@ -1115,6 +1115,6 @@
   "status": "pending",
   "logged_at": "2026-12-02T08:21:59Z",
   "line_first": 2.5,
-  "line_updated_at": "2026-12-05T19:00:42Z"
+  "line_updated_at": "2026-12-06T18:58:06Z"
  }
 ]
