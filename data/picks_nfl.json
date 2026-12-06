@@ -1045,10 +1045,14 @@
   "units": 1.5,
   "pred_away": 26.936,
   "pred_home": 16.307,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-02T08:21:59Z",
   "line_first": -6.5,
-  "line_updated_at": "2026-12-03T12:59:58Z"
+  "line_updated_at": "2026-12-03T12:59:58Z",
+  "home_pts": 27.0,
+  "away_pts": 10.0,
+  "result": -1,
+  "net": -1.5
  },
  {
   "id": "2026_13_WAS_TEN|spread",
@@ -1068,10 +1072,14 @@
   "units": 1.0,
   "pred_away": 25.967,
   "pred_home": 17.572,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-02T08:21:59Z",
   "line_first": -4.5,
-  "line_updated_at": "2026-12-03T12:59:58Z"
+  "line_updated_at": "2026-12-03T12:59:58Z",
+  "home_pts": 27.0,
+  "away_pts": 20.0,
+  "result": -1,
+  "net": -1.0
  },
  {
   "id": "2026_13_MIA_DEN|spread",
