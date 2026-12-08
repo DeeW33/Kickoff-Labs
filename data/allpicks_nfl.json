@@ -7170,11 +7170,14 @@
   "away": "DAL",
   "home": "SEA",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-05T19:00:42Z",
   "team": "SEA",
   "line": null,
-  "side": null
+  "side": null,
+  "home_pts": 36.0,
+  "away_pts": 10.0,
+  "result": 1
  },
  {
   "id": "2026_13_DAL_SEA|spread",
@@ -7185,11 +7188,14 @@
   "away": "DAL",
   "home": "SEA",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-05T19:00:42Z",
   "team": "DAL",
   "line": 7.0,
-  "side": null
+  "side": null,
+  "home_pts": 36.0,
+  "away_pts": 10.0,
+  "result": -1
  },
  {
   "id": "2026_13_DAL_SEA|total",
@@ -7200,10 +7206,58 @@
   "away": "DAL",
   "home": "SEA",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-05T19:00:42Z",
   "team": null,
   "line": 51.5,
-  "side": "Under"
+  "side": "Under",
+  "home_pts": 36.0,
+  "away_pts": 10.0,
+  "result": 1
+ },
+ {
+  "id": "2026_14_MIN_NE|su",
+  "type": "su",
+  "game_id": "2026_14_MIN_NE",
+  "league": "nfl",
+  "kickoff": "2026-12-11T01:15:00Z",
+  "away": "MIN",
+  "home": "NE",
+  "units": 1.0,
+  "status": "pending",
+  "logged_at": "2026-12-08T22:09:22Z",
+  "team": "MIN",
+  "line": null,
+  "side": null
+ },
+ {
+  "id": "2026_14_MIN_NE|spread",
+  "type": "spread",
+  "game_id": "2026_14_MIN_NE",
+  "league": "nfl",
+  "kickoff": "2026-12-11T01:15:00Z",
+  "away": "MIN",
+  "home": "NE",
+  "units": 1.0,
+  "status": "pending",
+  "logged_at": "2026-12-08T22:09:22Z",
+  "team": "NE",
+  "line": 4.5,
+  "side": null
+ },
+ {
+  "id": "2026_14_MIN_NE|total",
+  "type": "total",
+  "game_id": "2026_14_MIN_NE",
+  "league": "nfl",
+  "kickoff": "2026-12-11T01:15:00Z",
+  "away": "MIN",
+  "home": "NE",
+  "units": 1.0,
+  "status": "pending",
+  "logged_at": "2026-12-08T22:09:22Z",
+  "team": null,
+  "line": 39.5,
+  "side": "Over"
  }
 ]
