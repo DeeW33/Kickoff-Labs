@@ -1099,8 +1099,12 @@
   "units": 1.0,
   "pred_away": 14.366,
   "pred_home": 27.317,
-  "status": "pending",
-  "logged_at": "2026-12-02T08:21:59Z"
+  "status": "graded",
+  "logged_at": "2026-12-02T08:21:59Z",
+  "home_pts": 41.0,
+  "away_pts": 10.0,
+  "result": -1,
+  "net": -1.0
  },
  {
   "id": "2026_13_HOU_PIT|spread",
@@ -1120,9 +1124,13 @@
   "units": 1.0,
   "pred_away": 20.453,
   "pred_home": 21.281,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-02T08:21:59Z",
   "line_first": 2.5,
-  "line_updated_at": "2026-12-06T18:58:06Z"
+  "line_updated_at": "2026-12-06T18:58:06Z",
+  "home_pts": 13.0,
+  "away_pts": 10.0,
+  "result": 1,
+  "net": 0.909
  }
 ]
