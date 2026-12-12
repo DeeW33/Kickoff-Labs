@@ -1126,8 +1126,12 @@
   "units": 1.5,
   "pred_away": 21.053,
   "pred_home": 20.961,
-  "status": "pending",
-  "logged_at": "2026-12-08T22:09:22Z"
+  "status": "graded",
+  "logged_at": "2026-12-08T22:09:22Z",
+  "home_pts": 9.0,
+  "away_pts": 10.0,
+  "result": 1,
+  "net": 1.364
  },
  {
   "id": "2026_14_TEN_DET|spread",
@@ -1142,7 +1146,7 @@
   "home": "DET",
   "team": "DET",
   "side": null,
-  "line": -9.5,
+  "line": -10.0,
   "edge": 7.206,
   "units": 1.5,
   "pred_away": 19.607,
@@ -1150,7 +1154,7 @@
   "status": "pending",
   "logged_at": "2026-12-08T22:09:22Z",
   "line_first": -7.5,
-  "line_updated_at": "2026-12-10T01:11:35Z"
+  "line_updated_at": "2026-12-12T03:51:33Z"
  },
  {
   "id": "2026_14_CHI_MIA|spread",
