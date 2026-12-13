@@ -1146,7 +1146,7 @@
   "home": "DET",
   "team": "DET",
   "side": null,
-  "line": -10.0,
+  "line": -9.5,
   "edge": 7.206,
   "units": 1.5,
   "pred_away": 19.607,
@@ -1154,7 +1154,7 @@
   "status": "pending",
   "logged_at": "2026-12-08T22:09:22Z",
   "line_first": -7.5,
-  "line_updated_at": "2026-12-12T03:51:33Z"
+  "line_updated_at": "2026-12-13T02:28:53Z"
  },
  {
   "id": "2026_14_CHI_MIA|spread",
@@ -1169,7 +1169,7 @@
   "home": "MIA",
   "team": "MIA",
   "side": null,
-  "line": 15.5,
+  "line": 16.5,
   "edge": 5.478,
   "units": 1.5,
   "pred_away": 25.257,
@@ -1177,6 +1177,6 @@
   "status": "pending",
   "logged_at": "2026-12-08T22:09:22Z",
   "line_first": 16.5,
-  "line_updated_at": "2026-12-10T01:11:35Z"
+  "line_updated_at": "2026-12-13T02:28:53Z"
  }
 ]
