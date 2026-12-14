@@ -7278,11 +7278,14 @@
   "away": "BUF",
   "home": "GB",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-11T04:00:00Z",
   "team": "BUF",
   "line": null,
-  "side": null
+  "side": null,
+  "home_pts": 37.0,
+  "away_pts": 40.0,
+  "result": 1
  },
  {
   "id": "2026_14_BUF_GB|spread",
@@ -7293,11 +7296,14 @@
   "away": "BUF",
   "home": "GB",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-11T04:00:00Z",
   "team": "GB",
   "line": 2.5,
-  "side": null
+  "side": null,
+  "home_pts": 37.0,
+  "away_pts": 40.0,
+  "result": -1
  },
  {
   "id": "2026_14_BUF_GB|total",
@@ -7308,11 +7314,14 @@
   "away": "BUF",
   "home": "GB",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-11T04:00:00Z",
   "team": null,
   "line": 50.5,
-  "side": "Under"
+  "side": "Under",
+  "home_pts": 37.0,
+  "away_pts": 40.0,
+  "result": -1
  },
  {
   "id": "2026_14_LA_SF|su",
