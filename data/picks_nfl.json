@@ -1303,5 +1303,26 @@
   "pred_home": 23.305,
   "status": "pending",
   "logged_at": "2026-12-16T04:55:20Z"
+ },
+ {
+  "id": "2026_15_NYJ_ARI|spread",
+  "type": "spread",
+  "ml": null,
+  "game_id": "2026_15_NYJ_ARI",
+  "league": "nfl",
+  "season": 2026,
+  "week": 15,
+  "kickoff": "2026-12-20T21:05:00Z",
+  "away": "NYJ",
+  "home": "ARI",
+  "team": "ARI",
+  "side": null,
+  "line": 5.5,
+  "edge": 3.876,
+  "units": 1.0,
+  "pred_away": 23.388,
+  "pred_home": 21.763,
+  "status": "pending",
+  "logged_at": "2026-12-17T17:00:09Z"
  }
 ]
