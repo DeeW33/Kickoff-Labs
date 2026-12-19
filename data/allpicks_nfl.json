@@ -8709,5 +8709,50 @@
   "team": null,
   "line": 48.5,
   "side": "Under"
+ },
+ {
+  "id": "2026_15_NE_KC|su",
+  "type": "su",
+  "game_id": "2026_15_NE_KC",
+  "league": "nfl",
+  "kickoff": "2026-12-22T01:15:00Z",
+  "away": "NE",
+  "home": "KC",
+  "units": 1.0,
+  "status": "pending",
+  "logged_at": "2026-12-19T15:38:45Z",
+  "team": "KC",
+  "line": null,
+  "side": null
+ },
+ {
+  "id": "2026_15_NE_KC|spread",
+  "type": "spread",
+  "game_id": "2026_15_NE_KC",
+  "league": "nfl",
+  "kickoff": "2026-12-22T01:15:00Z",
+  "away": "NE",
+  "home": "KC",
+  "units": 1.0,
+  "status": "pending",
+  "logged_at": "2026-12-19T15:38:45Z",
+  "team": "NE",
+  "line": 10.5,
+  "side": null
+ },
+ {
+  "id": "2026_15_NE_KC|total",
+  "type": "total",
+  "game_id": "2026_15_NE_KC",
+  "league": "nfl",
+  "kickoff": "2026-12-22T01:15:00Z",
+  "away": "NE",
+  "home": "KC",
+  "units": 1.0,
+  "status": "pending",
+  "logged_at": "2026-12-19T15:38:45Z",
+  "team": null,
+  "line": 37.5,
+  "side": "Over"
  }
 ]
