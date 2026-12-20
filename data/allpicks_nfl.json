@@ -8088,11 +8088,14 @@
   "away": "SEA",
   "home": "PHI",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-17T17:00:09Z",
   "team": "SEA",
   "line": null,
-  "side": null
+  "side": null,
+  "home_pts": 17.0,
+  "away_pts": 25.0,
+  "result": 1
  },
  {
   "id": "2026_15_SEA_PHI|spread",
@@ -8103,11 +8106,14 @@
   "away": "SEA",
   "home": "PHI",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-17T17:00:09Z",
   "team": "PHI",
   "line": 11.5,
-  "side": null
+  "side": null,
+  "home_pts": 17.0,
+  "away_pts": 25.0,
+  "result": 1
  },
  {
   "id": "2026_15_SEA_PHI|total",
@@ -8118,11 +8124,14 @@
   "away": "SEA",
   "home": "PHI",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-17T17:00:09Z",
   "team": null,
   "line": 38.5,
-  "side": "Over"
+  "side": "Over",
+  "home_pts": 17.0,
+  "away_pts": 25.0,
+  "result": 1
  },
  {
   "id": "2026_15_CHI_BUF|su",
@@ -8133,11 +8142,14 @@
   "away": "CHI",
   "home": "BUF",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-17T17:00:09Z",
   "team": "BUF",
   "line": null,
-  "side": null
+  "side": null,
+  "home_pts": 34.0,
+  "away_pts": 28.0,
+  "result": 1
  },
  {
   "id": "2026_15_CHI_BUF|spread",
@@ -8148,11 +8160,14 @@
   "away": "CHI",
   "home": "BUF",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-17T17:00:09Z",
   "team": "BUF",
   "line": -3.0,
-  "side": null
+  "side": null,
+  "home_pts": 34.0,
+  "away_pts": 28.0,
+  "result": 1
  },
  {
   "id": "2026_15_CHI_BUF|total",
@@ -8163,11 +8178,14 @@
   "away": "CHI",
   "home": "BUF",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-17T17:00:09Z",
   "team": null,
   "line": 56.5,
-  "side": "Under"
+  "side": "Under",
+  "home_pts": 34.0,
+  "away_pts": 28.0,
+  "result": -1
  },
  {
   "id": "2026_15_NO_TB|su",
