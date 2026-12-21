@@ -8196,11 +8196,14 @@
   "away": "NO",
   "home": "TB",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "TB",
   "line": null,
-  "side": null
+  "side": null,
+  "home_pts": 20.0,
+  "away_pts": 32.0,
+  "result": -1
  },
  {
   "id": "2026_15_NO_TB|spread",
@@ -8211,11 +8214,14 @@
   "away": "NO",
   "home": "TB",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "TB",
   "line": -6.5,
-  "side": null
+  "side": null,
+  "home_pts": 20.0,
+  "away_pts": 32.0,
+  "result": -1
  },
  {
   "id": "2026_15_NO_TB|total",
@@ -8226,11 +8232,14 @@
   "away": "NO",
   "home": "TB",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": null,
   "line": 42.5,
-  "side": "Over"
+  "side": "Over",
+  "home_pts": 20.0,
+  "away_pts": 32.0,
+  "result": 1
  },
  {
   "id": "2026_15_CIN_CAR|su",
@@ -8241,11 +8250,14 @@
   "away": "CIN",
   "home": "CAR",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "CIN",
   "line": null,
-  "side": null
+  "side": null,
+  "home_pts": 45.0,
+  "away_pts": 20.0,
+  "result": -1
  },
  {
   "id": "2026_15_CIN_CAR|spread",
@@ -8256,11 +8268,14 @@
   "away": "CIN",
   "home": "CAR",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "CIN",
   "line": -3.5,
-  "side": null
+  "side": null,
+  "home_pts": 45.0,
+  "away_pts": 20.0,
+  "result": -1
  },
  {
   "id": "2026_15_CIN_CAR|total",
@@ -8271,11 +8286,14 @@
   "away": "CIN",
   "home": "CAR",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": null,
   "line": 55.5,
-  "side": "Under"
+  "side": "Under",
+  "home_pts": 45.0,
+  "away_pts": 20.0,
+  "result": -1
  },
  {
   "id": "2026_15_MIA_GB|su",
@@ -8286,11 +8304,14 @@
   "away": "MIA",
   "home": "GB",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "GB",
   "line": null,
-  "side": null
+  "side": null,
+  "home_pts": 28.0,
+  "away_pts": 7.0,
+  "result": 1
  },
  {
   "id": "2026_15_MIA_GB|spread",
@@ -8301,11 +8322,14 @@
   "away": "MIA",
   "home": "GB",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "GB",
   "line": -13.5,
-  "side": null
+  "side": null,
+  "home_pts": 28.0,
+  "away_pts": 7.0,
+  "result": 1
  },
  {
   "id": "2026_15_MIA_GB|total",
@@ -8316,11 +8340,14 @@
   "away": "MIA",
   "home": "GB",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": null,
   "line": 42.5,
-  "side": "Over"
+  "side": "Over",
+  "home_pts": 28.0,
+  "away_pts": 7.0,
+  "result": -1
  },
  {
   "id": "2026_15_JAX_HOU|su",
@@ -8331,11 +8358,14 @@
   "away": "JAX",
   "home": "HOU",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "JAX",
   "line": null,
-  "side": null
+  "side": null,
+  "home_pts": 10.0,
+  "away_pts": 16.0,
+  "result": 1
  },
  {
   "id": "2026_15_JAX_HOU|spread",
@@ -8346,11 +8376,14 @@
   "away": "JAX",
   "home": "HOU",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "JAX",
   "line": 3.5,
-  "side": null
+  "side": null,
+  "home_pts": 10.0,
+  "away_pts": 16.0,
+  "result": 1
  },
  {
   "id": "2026_15_JAX_HOU|total",
@@ -8361,11 +8394,14 @@
   "away": "JAX",
   "home": "HOU",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": null,
   "line": 40.5,
-  "side": "Over"
+  "side": "Over",
+  "home_pts": 10.0,
+  "away_pts": 16.0,
+  "result": -1
  },
  {
   "id": "2026_15_BAL_PIT|su",
@@ -8376,11 +8412,14 @@
   "away": "BAL",
   "home": "PIT",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "PIT",
   "line": null,
-  "side": null
+  "side": null,
+  "home_pts": 13.0,
+  "away_pts": 13.0,
+  "result": 0
  },
  {
   "id": "2026_15_BAL_PIT|spread",
@@ -8391,11 +8430,14 @@
   "away": "BAL",
   "home": "PIT",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "PIT",
   "line": -2.5,
-  "side": null
+  "side": null,
+  "home_pts": 13.0,
+  "away_pts": 13.0,
+  "result": -1
  },
  {
   "id": "2026_15_BAL_PIT|total",
@@ -8406,11 +8448,14 @@
   "away": "BAL",
   "home": "PIT",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": null,
   "line": 39.5,
-  "side": "Over"
+  "side": "Over",
+  "home_pts": 13.0,
+  "away_pts": 13.0,
+  "result": -1
  },
  {
   "id": "2026_15_CLE_NYG|su",
@@ -8421,11 +8466,14 @@
   "away": "CLE",
   "home": "NYG",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "NYG",
   "line": null,
-  "side": null
+  "side": null,
+  "home_pts": 21.0,
+  "away_pts": 13.0,
+  "result": 1
  },
  {
   "id": "2026_15_CLE_NYG|spread",
@@ -8436,11 +8484,14 @@
   "away": "CLE",
   "home": "NYG",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "CLE",
   "line": 3.0,
-  "side": null
+  "side": null,
+  "home_pts": 21.0,
+  "away_pts": 13.0,
+  "result": -1
  },
  {
   "id": "2026_15_CLE_NYG|total",
@@ -8451,11 +8502,14 @@
   "away": "CLE",
   "home": "NYG",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": null,
   "line": 41.5,
-  "side": "Under"
+  "side": "Under",
+  "home_pts": 21.0,
+  "away_pts": 13.0,
+  "result": 1
  },
  {
   "id": "2026_15_ATL_WAS|su",
@@ -8466,11 +8520,14 @@
   "away": "ATL",
   "home": "WAS",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "WAS",
   "line": null,
-  "side": null
+  "side": null,
+  "home_pts": 21.0,
+  "away_pts": 22.0,
+  "result": -1
  },
  {
   "id": "2026_15_ATL_WAS|spread",
@@ -8481,11 +8538,14 @@
   "away": "ATL",
   "home": "WAS",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "WAS",
   "line": -5.5,
-  "side": null
+  "side": null,
+  "home_pts": 21.0,
+  "away_pts": 22.0,
+  "result": -1
  },
  {
   "id": "2026_15_ATL_WAS|total",
@@ -8496,11 +8556,14 @@
   "away": "ATL",
   "home": "WAS",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": null,
   "line": 41.5,
-  "side": "Over"
+  "side": "Over",
+  "home_pts": 21.0,
+  "away_pts": 22.0,
+  "result": 1
  },
  {
   "id": "2026_15_NYJ_ARI|su",
@@ -8511,11 +8574,14 @@
   "away": "NYJ",
   "home": "ARI",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "NYJ",
   "line": null,
-  "side": null
+  "side": null,
+  "home_pts": 14.0,
+  "away_pts": 35.0,
+  "result": 1
  },
  {
   "id": "2026_15_NYJ_ARI|spread",
@@ -8526,11 +8592,14 @@
   "away": "NYJ",
   "home": "ARI",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "ARI",
   "line": 5.5,
-  "side": null
+  "side": null,
+  "home_pts": 14.0,
+  "away_pts": 35.0,
+  "result": -1
  },
  {
   "id": "2026_15_NYJ_ARI|total",
@@ -8541,11 +8610,14 @@
   "away": "NYJ",
   "home": "ARI",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": null,
   "line": 43.5,
-  "side": "Over"
+  "side": "Over",
+  "home_pts": 14.0,
+  "away_pts": 35.0,
+  "result": 1
  },
  {
   "id": "2026_15_DAL_LA|su",
@@ -8556,11 +8628,14 @@
   "away": "DAL",
   "home": "LA",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "LA",
   "line": null,
-  "side": null
+  "side": null,
+  "home_pts": 30.0,
+  "away_pts": 23.0,
+  "result": 1
  },
  {
   "id": "2026_15_DAL_LA|spread",
@@ -8571,11 +8646,14 @@
   "away": "DAL",
   "home": "LA",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "LA",
   "line": -3.5,
-  "side": null
+  "side": null,
+  "home_pts": 30.0,
+  "away_pts": 23.0,
+  "result": 1
  },
  {
   "id": "2026_15_DAL_LA|total",
@@ -8586,11 +8664,14 @@
   "away": "DAL",
   "home": "LA",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": null,
   "line": 51.5,
-  "side": "Over"
+  "side": "Over",
+  "home_pts": 30.0,
+  "away_pts": 23.0,
+  "result": 1
  },
  {
   "id": "2026_15_DEN_LV|su",
@@ -8601,11 +8682,14 @@
   "away": "DEN",
   "home": "LV",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "DEN",
   "line": null,
-  "side": null
+  "side": null,
+  "home_pts": 30.0,
+  "away_pts": 31.0,
+  "result": 1
  },
  {
   "id": "2026_15_DEN_LV|spread",
@@ -8616,11 +8700,14 @@
   "away": "DEN",
   "home": "LV",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "DEN",
   "line": -7.0,
-  "side": null
+  "side": null,
+  "home_pts": 30.0,
+  "away_pts": 31.0,
+  "result": -1
  },
  {
   "id": "2026_15_DEN_LV|total",
@@ -8631,11 +8718,14 @@
   "away": "DEN",
   "home": "LV",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": null,
   "line": 45.5,
-  "side": "Under"
+  "side": "Under",
+  "home_pts": 30.0,
+  "away_pts": 31.0,
+  "result": -1
  },
  {
   "id": "2026_15_DET_MIN|su",
@@ -8646,11 +8736,14 @@
   "away": "DET",
   "home": "MIN",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "MIN",
   "line": null,
-  "side": null
+  "side": null,
+  "home_pts": 24.0,
+  "away_pts": 27.0,
+  "result": -1
  },
  {
   "id": "2026_15_DET_MIN|spread",
@@ -8661,11 +8754,14 @@
   "away": "DET",
   "home": "MIN",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "DET",
   "line": 4.5,
-  "side": null
+  "side": null,
+  "home_pts": 24.0,
+  "away_pts": 27.0,
+  "result": 1
  },
  {
   "id": "2026_15_DET_MIN|total",
@@ -8676,11 +8772,14 @@
   "away": "DET",
   "home": "MIN",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": null,
   "line": 44.5,
-  "side": "Over"
+  "side": "Over",
+  "home_pts": 24.0,
+  "away_pts": 27.0,
+  "result": 1
  },
  {
   "id": "2026_15_IND_TEN|su",
@@ -8691,11 +8790,14 @@
   "away": "IND",
   "home": "TEN",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "IND",
   "line": null,
-  "side": null
+  "side": null,
+  "home_pts": 20.0,
+  "away_pts": 14.0,
+  "result": -1
  },
  {
   "id": "2026_15_IND_TEN|ml",
@@ -8706,12 +8808,15 @@
   "away": "IND",
   "home": "TEN",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": "IND",
   "line": null,
   "side": null,
-  "ml": -116.0
+  "ml": -116.0,
+  "home_pts": 20.0,
+  "away_pts": 14.0,
+  "result": -1
  },
  {
   "id": "2026_15_IND_TEN|total",
@@ -8722,11 +8827,14 @@
   "away": "IND",
   "home": "TEN",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-18T16:33:13Z",
   "team": null,
   "line": 48.5,
-  "side": "Under"
+  "side": "Under",
+  "home_pts": 20.0,
+  "away_pts": 14.0,
+  "result": 1
  },
  {
   "id": "2026_15_NE_KC|su",

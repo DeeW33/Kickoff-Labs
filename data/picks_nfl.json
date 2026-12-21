@@ -1234,8 +1234,12 @@
   "units": 1.0,
   "pred_away": 18.046,
   "pred_home": 24.057,
-  "status": "pending",
-  "logged_at": "2026-12-15T08:07:08Z"
+  "status": "graded",
+  "logged_at": "2026-12-15T08:07:08Z",
+  "home_pts": 13.0,
+  "away_pts": 13.0,
+  "result": -1,
+  "net": -1.0
  },
  {
   "id": "2026_15_JAX_HOU|spread",
@@ -1255,10 +1259,14 @@
   "units": 1.5,
   "pred_away": 23.568,
   "pred_home": 22.371,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-16T04:55:20Z",
   "line_first": 3.5,
-  "line_updated_at": "2026-12-20T15:56:54Z"
+  "line_updated_at": "2026-12-20T15:56:54Z",
+  "home_pts": 10.0,
+  "away_pts": 16.0,
+  "result": 1,
+  "net": 1.364
  },
  {
   "id": "2026_15_NYJ_ARI|spread",
@@ -1278,10 +1286,14 @@
   "units": 1.0,
   "pred_away": 23.388,
   "pred_home": 21.763,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-17T17:00:09Z",
   "line_first": 5.5,
-  "line_updated_at": "2026-12-19T19:02:04Z"
+  "line_updated_at": "2026-12-19T19:02:04Z",
+  "home_pts": 14.0,
+  "away_pts": 35.0,
+  "result": -1,
+  "net": -1.0
  },
  {
   "id": "2026_15_DEN_LV|spread",
@@ -1301,10 +1313,14 @@
   "units": 1.0,
   "pred_away": 27.2,
   "pred_home": 17.699,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-15T08:07:08Z",
   "line_first": -6.5,
-  "line_updated_at": "2026-12-20T15:56:54Z"
+  "line_updated_at": "2026-12-20T15:56:54Z",
+  "home_pts": 30.0,
+  "away_pts": 31.0,
+  "result": -1,
+  "net": -1.0
  },
  {
   "id": "2026_15_DET_MIN|spread",
@@ -1324,9 +1340,13 @@
   "units": 1.0,
   "pred_away": 22.513,
   "pred_home": 23.305,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-16T04:55:20Z",
   "line_first": 4.5,
-  "line_updated_at": "2026-12-20T15:56:54Z"
+  "line_updated_at": "2026-12-20T15:56:54Z",
+  "home_pts": 24.0,
+  "away_pts": 27.0,
+  "result": 1,
+  "net": 0.909
  }
 ]
