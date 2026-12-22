@@ -8845,11 +8845,14 @@
   "away": "NE",
   "home": "KC",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-19T15:38:45Z",
   "team": "KC",
   "line": null,
-  "side": null
+  "side": null,
+  "home_pts": 20.0,
+  "away_pts": 23.0,
+  "result": -1
  },
  {
   "id": "2026_15_NE_KC|spread",
@@ -8860,11 +8863,14 @@
   "away": "NE",
   "home": "KC",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-19T15:38:45Z",
   "team": "NE",
   "line": 10.5,
-  "side": null
+  "side": null,
+  "home_pts": 20.0,
+  "away_pts": 23.0,
+  "result": 1
  },
  {
   "id": "2026_15_NE_KC|total",
@@ -8875,10 +8881,58 @@
   "away": "NE",
   "home": "KC",
   "units": 1.0,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-19T15:38:45Z",
   "team": null,
   "line": 37.5,
+  "side": "Over",
+  "home_pts": 20.0,
+  "away_pts": 23.0,
+  "result": 1
+ },
+ {
+  "id": "2026_16_HOU_PHI|su",
+  "type": "su",
+  "game_id": "2026_16_HOU_PHI",
+  "league": "nfl",
+  "kickoff": "2026-12-25T01:15:00Z",
+  "away": "HOU",
+  "home": "PHI",
+  "units": 1.0,
+  "status": "pending",
+  "logged_at": "2026-12-22T17:46:52Z",
+  "team": "HOU",
+  "line": null,
+  "side": null
+ },
+ {
+  "id": "2026_16_HOU_PHI|spread",
+  "type": "spread",
+  "game_id": "2026_16_HOU_PHI",
+  "league": "nfl",
+  "kickoff": "2026-12-25T01:15:00Z",
+  "away": "HOU",
+  "home": "PHI",
+  "units": 1.0,
+  "status": "pending",
+  "logged_at": "2026-12-22T17:46:52Z",
+  "team": "PHI",
+  "line": 7.0,
+  "side": null
+ },
+ {
+  "id": "2026_16_HOU_PHI|total",
+  "type": "total",
+  "game_id": "2026_16_HOU_PHI",
+  "league": "nfl",
+  "kickoff": "2026-12-25T01:15:00Z",
+  "away": "HOU",
+  "home": "PHI",
+  "units": 1.0,
+  "status": "pending",
+  "logged_at": "2026-12-22T17:46:52Z",
+  "team": null,
+  "line": 36.5,
   "side": "Over"
  }
 ]
