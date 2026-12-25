@@ -1315,10 +1315,14 @@
   "units": 1.0,
   "pred_away": 22.259,
   "pred_home": 18.406,
-  "status": "pending",
+  "status": "graded",
   "logged_at": "2026-12-22T17:46:52Z",
   "line_first": 7.0,
-  "line_updated_at": "2026-12-24T17:29:43Z"
+  "line_updated_at": "2026-12-24T17:29:43Z",
+  "home_pts": 13.0,
+  "away_pts": 17.0,
+  "result": 1,
+  "net": 0.909
  },
  {
   "id": "2026_16_CIN_IND|spread",
