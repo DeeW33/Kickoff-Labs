@@ -1337,7 +1337,7 @@
   "home": "IND",
   "team": "IND",
   "side": null,
-  "line": 7.5,
+  "line": 9.5,
   "edge": 3.783,
   "units": 1.0,
   "pred_away": 23.588,
@@ -1345,7 +1345,7 @@
   "status": "pending",
   "logged_at": "2026-12-22T17:46:52Z",
   "line_first": 7.0,
-  "line_updated_at": "2026-12-24T17:29:43Z"
+  "line_updated_at": "2026-12-26T16:43:09Z"
  },
  {
   "id": "2026_16_CAR_PIT|spread",
